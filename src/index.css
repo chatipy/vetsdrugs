@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;750&display=swap');
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+@theme {
+  --color-surface-dim: #020617;
+  --color-surface-bright: #0f172a;
+  --color-surface-container-lowest: #0b0f19;
+  --color-surface-container-low: #0f172a;
+  --color-surface-container: #1e293b;
+  --color-surface-container-high: #334155;
+  --color-surface-container-highest: #475569;
+  --color-background: #020617;
+  --color-surface: #020617;
+  --color-on-background: #f8fafc;
+  --color-on-surface: #f8fafc;
+  --color-on-surface-variant: #94a3b8;
+  --color-outline: rgba(255, 255, 255, 0.15);
+  --color-outline-variant: rgba(255, 255, 255, 0.08);
+  
+  --color-primary: #22d3ee;
+  --color-on-primary: #020617;
+  --color-primary-container: rgba(6, 182, 212, 0.12);
+  --color-on-primary-container: #22d3ee;
+  --color-primary-fixed: #67e8f9;
+  --color-primary-fixed-dim: #22d3ee;
+  
+  --color-secondary: #818cf8;
+  --color-on-secondary: #020617;
+  --color-secondary-container: rgba(99, 102, 241, 0.12);
+  --color-on-secondary-container: #818cf8;
+  
+  --color-tertiary: #34d399;
+  --color-on-tertiary: #020617;
+  --color-tertiary-container: rgba(52, 211, 153, 0.12);
+  --color-on-tertiary-container: #34d399;
+  
+  --color-error: #f87171;
+  --color-on-error: #020617;
+  --color-error-container: rgba(248, 113, 113, 0.12);
+  --color-on-error-container: #f87171;
+
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-margin-mobile: 16px;
+  --spacing-margin-tablet: 24px;
+  --spacing-xl: 32px;
+  --spacing-base: 8px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+
+  --font-headline: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root[data-theme='dark'] {
+  --color-background: #020617;
+  --color-surface: #020617;
+  --color-on-background: #f8fafc;
+  --color-on-surface: #f8fafc;
+  --color-on-surface-variant: #94a3b8;
+  --color-outline: rgba(255, 255, 255, 0.15);
+  --color-outline-variant: rgba(255, 255, 255, 0.08);
+  --color-primary: #22d3ee;
+  --color-on-primary: #020617;
+  --color-primary-container: rgba(6, 182, 212, 0.15);
+  --color-on-primary-container: #22d3ee;
+  --color-secondary: #818cf8;
+  --color-on-secondary: #020617;
+  --color-secondary-container: rgba(99, 102, 241, 0.15);
+  --color-on-secondary-container: #818cf8;
+  --color-tertiary: #34d399;
+  --color-on-tertiary: #020617;
+  --color-tertiary-container: rgba(52, 211, 153, 0.15);
+  --color-on-tertiary-container: #34d399;
+  --color-error: #f87171;
+  --color-on-error: #020617;
+  --color-error-container: rgba(248, 113, 113, 0.12);
+  --color-on-error-container: #f87171;
+  
+  /* Gradation */
+  --bg-gradient: linear-gradient(180deg, #020617 0%, #090e1f 50%, #040815 100%);
+  --glass-bg: rgba(15, 23, 42, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.07);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.35);
+  
+  --card-hover-bg: rgba(30, 41, 59, 0.5);
+  --card-hover-border: rgba(34, 211, 238, 0.25);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --color-surface-dim: #cbd5e1;
+  --color-surface-bright: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8fafc;
+  --color-surface-container: #f1f5f9;
+  --color-surface-container-high: #e2e8f0;
+  --color-surface-container-highest: #cbd5e1;
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-on-background: #0f172a;
+  --color-on-surface: #0f172a;
+  --color-on-surface-variant: #64748b;
+  --color-outline: rgba(15, 23, 42, 0.12);
+  --color-outline-variant: rgba(15, 23, 42, 0.06);
+  
+  --color-primary: #0d9488;
+  --color-on-primary: #ffffff;
+  --color-primary-container: rgba(13, 148, 136, 0.1);
+  --color-on-primary-container: #0f766e;
+  
+  --color-secondary: #4f46e5;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: rgba(79, 70, 229, 0.1);
+  --color-on-secondary-container: #4338ca;
+  
+  --color-tertiary: #10b981;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: rgba(16, 185, 129, 0.1);
+  --color-on-tertiary-container: #047857;
+  
+  --color-error: #ef4444;
+  --color-on-error: #ffffff;
+  --color-error-container: rgba(239, 68, 68, 0.1);
+  --color-on-error-container: #b91c1c;
+
+  /* Gradation */
+  --bg-gradient: linear-gradient(180deg, #f4faf6 0%, #fafdfb 50%, #f1f5f9 100%);
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(15, 23, 42, 0.06);
+  --glass-shadow: 0 8px 32px 0 rgba(15, 23, 42, 0.04);
+  
+  --card-hover-bg: rgba(255, 255, 255, 0.95);
+  --card-hover-border: rgba(13, 148, 136, 0.25);
+}
+
+@layer base {
+  html, body, #root {
+    min-height: 100%;
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--bg-gradient);
+    color: var(--color-on-background);
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headline);
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-outline);
+}
+
+/* Glassmorphic card styling utilities */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel:hover {
+  border-color: var(--card-hover-border);
+  background: var(--card-hover-bg);
+}
+
+/* Micro-animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.02); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.5s infinite ease-in-out;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
